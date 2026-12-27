@@ -20,5 +20,5 @@ The hero identifies the Socratic Method with Socrates, and the scaling challenge
 ## How to edit
 Open `index.html` in a text editor to change the text. Open `styles.css` to change colors, spacing, or layout.
 
-## How to publish on Cloudflare Pages
-Upload the whole folder, or connect a GitHub repo that contains these files. The site does not require a build step.
+## How to publish on Azure
+Any change to this repo will trigger an automatic update on Azure and thus to this webpage.
