@@ -1083,6 +1083,13 @@ h3 {
   line-height: 0.98;
 }
 
+.research-heading h1.eyebrow {
+  max-width: none;
+  margin-inline: 0;
+  font-size: 0.78rem;
+  line-height: inherit;
+}
+
 .research-heading p:not(.eyebrow) {
   max-width: 760px;
   margin-inline: auto;
@@ -1136,6 +1143,7 @@ h3 {
   text-transform: uppercase;
 }
 
+.insight-card h2,
 .insight-card h3 {
   max-width: 780px;
   font-size: clamp(2rem, 4vw, 3.4rem);
